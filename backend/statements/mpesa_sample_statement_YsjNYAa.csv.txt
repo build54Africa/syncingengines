@@ -1,0 +1,13 @@
+Date,Time,Transaction Type,Reference,Transaction ID,Counterparty MSISDN,Counterparty Name,Debit,Credit,Balance,Description
+2025-09-01,08:12:34,Paybill,UTIL-INV-1001,ABC1D2E3F4,+254700000001,Nairobi Water Co.,1200.0,0.0,18800.0,Paybill - Water bill
+2025-09-02,13:45:10,LIPA NA M-PESA,INV-2004,GHI5J6K7L8,+254700000002,Jumia Kenya,0.0,3500.0,22300.0,Lipa na M-PESA - Purchase
+2025-09-03,09:20:05,Withdraw,ATM-WD-01,MNO9P0Q1R2,,ATM Withdrawal,5000.0,0.0,17300.0,Cash withdrawal at ATM
+2025-09-05,17:30:22,Paybill,SCH-TERM-01,STU3V4W5X6,+254700000003,GreenHigh School,2500.0,0.0,14800.0,School fees - term payment
+2025-09-07,11:05:50,Send Money,PMT-3007,YZA7B8C9D0,+254700000004,John Doe,2000.0,0.0,12800.0,Sent to John - casual loan
+2025-09-10,14:40:11,Buy Goods,STORE-004,EFG2H3I4J5,+254700000005,Fuel Station,1500.0,0.0,11300.0,Fuel purchase
+2025-09-12,19:22:59,Receive Money,RCV-9012,KLM6N7O8P9,+254700000006,Alice Smith,0.0,5000.0,16300.0,Received from Alice - reimbursement
+2025-09-15,08:00:00,Paybill,UTIL-INV-1010,QRS1T2U3V4,+254700000007,KenGen,3000.0,0.0,13300.0,Electricity bill
+2025-09-18,12:15:45,LIPA NA M-PESA,INV-2020,WXY5Z6A7B8,+254700000008,Safaricom Shop,0.0,1200.0,14500.0,Airtime purchase (Bundle)
+2025-09-20,16:50:30,Send Money,PMT-3020,CDE9F0G1H2,+254700000009,Mama Mboga,800.0,0.0,13700.0,Sent to vendor - groceries
+2025-09-25,10:05:12,Withdraw,POS-WD-05,IJK3L4M5N6,,Till Withdrawal,2000.0,0.0,11700.0,Till cash withdrawal
+2025-09-27,09:30:00,Receive Money,SAL-SEP,OPQ7R8S9T0,+254700000010,Employer Ltd,0.0,50000.0,61700.0,Salary - September
