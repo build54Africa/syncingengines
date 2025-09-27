@@ -4,12 +4,12 @@ A production-ready full-stack web application that helps informal/gig workers (b
 
 ## Features
 
-- **No Authentication Required** - Demo mode with localStorage-based user switching
-- **Job Management** - Log jobs, track income, import from messages
-- **Trust Score System** - Explainable reputation scoring for lenders
-- **Statement Generation** - PDF statements for loan applications
-- **Legal Help Centre** - Self-help docs and lawyer referrals
-- **AI Integration** - Job parsing, anomaly detection, forecasting
+- **No Authentication Required** - Demo mode with localStorage-based user switchin.
+- **Job Management** - Log jobs, track income, import from messages.
+- **Trust Score System** - Explainable reputation scoring for lenders.
+- **Statement Generation** - PDF statements for loan applications.
+- **Legal Help Centre** - Self-help docs and lawyer referrals.
+- **AI Integration** - Job parsing, anomaly detection, forecasting.
 - **Multi-language Support** - English and Swahili
 
 ## Quick Start
