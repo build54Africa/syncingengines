@@ -1,10 +1,11 @@
 import { type NextRequest, NextResponse } from "next/server"
 
+export const dynamic = "force-dynamic"
+
 export async function GET(request: NextRequest) {
   try {
-    const { searchParams } = new URL(request.url)
-    const region = searchParams.get("region")
-    const topic = searchParams.get("topic")
+    const region = request.nextUrl.searchParams.get("region")
+    const topic = request.nextUrl.searchParams.get("topic")
 
     // Mock legal directory
     const directory = [

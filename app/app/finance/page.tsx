@@ -17,7 +17,7 @@ import {
   TrendingDown,
   Plus,
   Receipt,
-  PieChart,
+  LucidePieChart,
   Calendar,
   Target,
   AlertCircle,
@@ -32,7 +32,8 @@ import {
   ResponsiveContainer,
   BarChart,
   Bar,
-  PieChart as RechartsPieChart,
+  PieChart,
+  Pie,
   Cell,
 } from "recharts"
 
@@ -248,7 +249,7 @@ export default function FinancePage() {
         <Card>
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
             <CardTitle className="text-sm font-medium">Profit Margin</CardTitle>
-            <PieChart className="h-4 w-4 text-muted-foreground" />
+            <LucidePieChart className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
             <div className="text-2xl font-bold">
@@ -356,7 +357,7 @@ export default function FinancePage() {
             </div>
             <div className="flex items-center justify-center">
               <ResponsiveContainer width="100%" height={200}>
-                <RechartsPieChart>
+                <PieChart>
                   <Pie
                     data={mockFinanceData.expensesByCategory}
                     cx="50%"
@@ -370,7 +371,7 @@ export default function FinancePage() {
                     ))}
                   </Pie>
                   <Tooltip formatter={(value) => [`KES ${value.toLocaleString()}`, "Amount"]} />
-                </RechartsPieChart>
+                </PieChart>
               </ResponsiveContainer>
             </div>
           </div>
