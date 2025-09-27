@@ -1,0 +1,7 @@
+Django>=4.2
+djangorestframework>=3.14
+psycopg2-binary>=2.9    # optional if you use Postgres, you can ignore for sqlite
+PyPDF2>=3.0             # basic PDF reading
+pandas>=2.0             # CSV parsing
+reportlab>=4.0          # generating PDF reports (downloadable)
+python-dotenv>=1.0
