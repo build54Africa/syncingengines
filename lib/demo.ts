@@ -2,7 +2,7 @@
 export const DEMO_USERS = [
   {
     id: "demo-user-1",
-    name: "Musa Kiprotich",
+    name: "Musa Kiprotich.",
     trade: "Boda Rider",
     location: "Nairobi",
     avatar: "/african-man-motorcycle-rider.jpg",
