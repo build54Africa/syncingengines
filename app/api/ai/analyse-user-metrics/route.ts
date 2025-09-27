@@ -13,13 +13,13 @@ export async function POST(request: NextRequest) {
   try {
     const { userId, month } = await request.json()
 
-    // Mock anomaly detection
+    // Mock anomaly detection - in production this would analyze real user data
     const mockAnalysis = {
-      riskLevel: "low",
+      riskLevel: "low" as const,
       anomalies: [
         {
           type: "income_spike",
-          severity: "low",
+          severity: "low" as const,
           description: "Income increased by 15% this month",
           confidence: 0.7,
           recommendation: "Normal growth pattern, continue current strategy",
@@ -29,12 +29,12 @@ export async function POST(request: NextRequest) {
         {
           type: "performance",
           message: "Your on-time rate improved by 5% this month",
-          impact: "positive",
+          impact: "positive" as const,
         },
         {
           type: "opportunity",
           message: "Consider requesting ratings for 2 unrated completed jobs",
-          impact: "neutral",
+          impact: "neutral" as const,
         },
       ],
       trustScoreImpact: {
@@ -45,7 +45,7 @@ export async function POST(request: NextRequest) {
           "Request ratings from recent clients to improve rating component",
         ],
       },
-      integrityFlags: [],
+      integrityFlags: [] as string[],
       dataQuality: {
         completeness: 0.85,
         consistency: 0.92,
